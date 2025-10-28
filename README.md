@@ -1,4 +1,6 @@
 # Phone Usage Analysis Dashboard (Excel Project)
+![Call-Phone-Usage](https://github.com/user-attachments/assets/9a328408-187c-40a7-97e1-a98d6da92c78)
+
 
 ## Project Overview
 
